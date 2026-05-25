@@ -1,0 +1,6 @@
+{
+  "name": "Calculadora Graficadora",
+  "description": "Calculadora científica inteligente interactiva con panel de graficación 2D en tiempo real, soporte multi-función, zoom y arrastre interactivo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
